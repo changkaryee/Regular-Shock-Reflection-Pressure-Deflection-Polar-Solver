@@ -1,0 +1,9 @@
+
+
+__Acknowledgement of AI/LLM Use__
+Large Language Models (LLMs) were used as supplementary tools during the development of this project. Specifically, Claude (Anthropic) was utilized to support the following aspects:
+
+Code debugging, syntax correction, and inline commenting
+Iterative refinement of MATLAB functions for oblique shock calculations and pressure-deflection polar construction
+
+All engineering interpretations, mathematical formulations, and final validation of results were performed by the author.
